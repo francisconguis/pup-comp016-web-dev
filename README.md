@@ -1,6 +1,6 @@
 # COMP 016 – Web Development
 
-A collection of laboratory activities for **COMP 016 (Web Development)** at the Polytechnic University of the Philippines (PUP), covering frontend fundamentals, PHP backend scripting, database integration, and asynchronous JSON/Fetch API communication.
+A collection of laboratory activities for **COMP 016 (Web Development)** at the Polytechnic University of the Philippines (PUP), covering frontend fundamentals, PHP backend scripting, database integration, asynchronous JSON/Fetch API communication, and website security (SQLi & XSS).
 
 ## Repository Structure
 
@@ -11,6 +11,7 @@ A collection of laboratory activities for **COMP 016 (Web Development)** at the 
 | **Lab Activity 4** | `Lab Activity 4/Lab4_Conguis/` | Web Development Lab Activity 4 |
 | **Lab Activity 5** | `Lab Activity 5/Lab5_Conguis/` & `Lab Activity 5/setup.sql` | PHP & Database Integration (includes `setup.sql` schema/seed script) |
 | **Lab Activity 6** | `Lab Activity 6/Lab6_Conguis/` | Live Student Verification Widget (JSON & JavaScript Fetch API with PHP backend) |
+| **Lab Activity 7** | `Lab Activity 7/SecurityLab_Conguis/` | Website Security — SQL Injection (SQLi) & Cross-Site Scripting (XSS) exploits and patches using MySQLi Prepared Statements and `htmlspecialchars()` |
 
 ## Tech Stack
 
@@ -25,9 +26,10 @@ A collection of laboratory activities for **COMP 016 (Web Development)** at the 
    cd C:\xampp\htdocs
    git clone https://github.com/francisconguis/pup-comp016-web-dev.git
    ```
-2. Open the **XAMPP Control Panel** and start **Apache** (and **MySQL** for database-backed activities like Lab Activity 5).
+2. Open the **XAMPP Control Panel** and start **Apache** (and **MySQL** for database-backed activities like Lab Activities 5 and 7).
 3. For **Lab Activity 5**, import `Lab Activity 5/setup.sql` in **phpMyAdmin** (`http://localhost/phpmyadmin`).
-4. Open the desired lab in your browser via `http://localhost/pup-comp016-web-dev/...`.
+4. For **Lab Activity 7**, create the `security_lab` database with a `users` table (`id`, `username`, `password`) and seed a test user (e.g., `admin` / `secret123`), then update the MySQL host/port in `db_connect.php` if needed.
+5. Open the desired lab in your browser via `http://localhost/pup-comp016-web-dev/...`.
 
 ## Author
 
