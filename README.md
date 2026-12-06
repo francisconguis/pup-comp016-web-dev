@@ -1,4 +1,4 @@
-# COMP 016 – Web Development
+# COMP 016 - Web Development
 
 A collection of laboratory activities for **COMP 016 (Web Development)** at the Polytechnic University of the Philippines (PUP), covering frontend fundamentals, PHP backend scripting, database integration, asynchronous JSON/Fetch API communication, and website security (SQLi & XSS).
 
