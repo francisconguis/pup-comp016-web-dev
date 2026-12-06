@@ -11,7 +11,7 @@ A collection of laboratory activities for **COMP 016 (Web Development)** at the 
 | **Lab Activity 3** | `Lab Activity 3/` | CSS3 & Bootstrap 5 - Responsive 2026 Tech Symposium Registration page with custom hero styling, Bootstrap grid cards, and registration form (includes activity sheet and submission PDFs) |
 | **Lab Activity 4** | `Lab Activity 4/Lab4_Conguis/` | JavaScript DOM Manipulation & Event Listeners - BSIT Student Status Board with dynamic enrollment status updates and dark mode toggle (includes activity sheet and submission PDFs) |
 | **Lab Activity 5** | `Lab Activity 5/Lab5_Conguis/` & `Lab Activity 5/setup.sql` | PHP & Database Integration - Modular PHP student registration form with MySQL integration and `setup.sql` schema/seed script (includes activity sheet and submission PDFs) |
-| **Lab Activity 6** | `Lab Activity 6/Lab6_Conguis/` | Live Student Verification Widget (JSON & JavaScript Fetch API with PHP backend) |
+| **Lab Activity 6** | `Lab Activity 6/` | Live Student Verification Widget (JSON & JavaScript Fetch API with PHP backend) |
 | **Lab Activity 7** | `Lab Activity 7/SecurityLab_Conguis/` | Website Security - SQL Injection (SQLi) & Cross-Site Scripting (XSS) exploits and patches using MySQLi Prepared Statements and `htmlspecialchars()` |
 
 ## Tech Stack
