@@ -7,7 +7,7 @@ A collection of laboratory activities for **COMP 016 (Web Development)** at the 
 | Activity | Path | Description |
 | :--- | :--- | :--- |
 | **Lab Activity 2** | `Lab Activity 2/` | Semantic HTML5 & Forms - Student IT Association webpage with navigation, embedded media, and an HTML5 registration form (includes activity sheet and submission PDFs) |
-| **Lab Activity 3** | `Lab Activity 3/` | Web Development Lab Activity 3 |
+| **Lab Activity 3** | `Lab Activity 3/` | CSS3 & Bootstrap 5 - Responsive 2026 Tech Symposium Registration page with custom hero styling, Bootstrap grid cards, and registration form (includes activity sheet and submission PDFs) |
 | **Lab Activity 4** | `Lab Activity 4/Lab4_Conguis/` | Web Development Lab Activity 4 |
 | **Lab Activity 5** | `Lab Activity 5/Lab5_Conguis/` & `Lab Activity 5/setup.sql` | PHP & Database Integration (includes `setup.sql` schema/seed script) |
 | **Lab Activity 6** | `Lab Activity 6/Lab6_Conguis/` | Live Student Verification Widget (JSON & JavaScript Fetch API with PHP backend) |
