@@ -6,6 +6,7 @@ A collection of laboratory activities for **COMP 016 (Web Development)** at the 
 
 | Activity | Path | Description |
 | :--- | :--- | :--- |
+| **Lab Activity 1** | `Lab Activity 1/` | Introduction to Web Development - Case study on website value, frontend vs. backend technologies, team roles, and User-Centered Design (UCD) personas (submission PDF) |
 | **Lab Activity 2** | `Lab Activity 2/` | Semantic HTML5 & Forms - Student IT Association webpage with navigation, embedded media, and an HTML5 registration form (includes activity sheet and submission PDFs) |
 | **Lab Activity 3** | `Lab Activity 3/` | CSS3 & Bootstrap 5 - Responsive 2026 Tech Symposium Registration page with custom hero styling, Bootstrap grid cards, and registration form (includes activity sheet and submission PDFs) |
 | **Lab Activity 4** | `Lab Activity 4/Lab4_Conguis/` | JavaScript DOM Manipulation & Event Listeners - BSIT Student Status Board with dynamic enrollment status updates and dark mode toggle (includes activity sheet and submission PDFs) |
