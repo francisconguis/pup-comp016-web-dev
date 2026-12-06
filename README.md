@@ -11,7 +11,7 @@ A collection of laboratory activities for **COMP 016 (Web Development)** at the 
 | **Lab Activity 4** | `Lab Activity 4/Lab4_Conguis/` | Web Development Lab Activity 4 |
 | **Lab Activity 5** | `Lab Activity 5/Lab5_Conguis/` & `Lab Activity 5/setup.sql` | PHP & Database Integration (includes `setup.sql` schema/seed script) |
 | **Lab Activity 6** | `Lab Activity 6/Lab6_Conguis/` | Live Student Verification Widget (JSON & JavaScript Fetch API with PHP backend) |
-| **Lab Activity 7** | `Lab Activity 7/SecurityLab_Conguis/` | Website Security — SQL Injection (SQLi) & Cross-Site Scripting (XSS) exploits and patches using MySQLi Prepared Statements and `htmlspecialchars()` |
+| **Lab Activity 7** | `Lab Activity 7/SecurityLab_Conguis/` | Website Security - SQL Injection (SQLi) & Cross-Site Scripting (XSS) exploits and patches using MySQLi Prepared Statements and `htmlspecialchars()` |
 
 ## Tech Stack
 
